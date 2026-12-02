@@ -994,14 +994,14 @@
       <div class="apply-copy">
         <span class="eyebrow">상담 신청</span>
         <h2>상담 신청서를 남겨 주시면<br>확인 후 <span class="hl">24시간 내</span> 연락드립니다</h2>
-        <p>이름과 연락처만 있으면 됩니다. 주소와 출산 예정일을 함께 적어 주시면 담당 선생님 배정과 바우처 확인이 더 빨라집니다. 남겨 주신 내용은 대표번호로 문자가 접수됩니다.</p>
+        <p>이름과 연락처, 출산 예정일을 적어 주세요. 상세 주소를 함께 남겨 주시면 담당 선생님 배정과 바우처 확인이 더 빨라집니다. 남겨 주신 내용은 대표번호로 문자가 접수됩니다.</p>
 
         <ul class="apply-steps">
           <li>
             <span class="n" aria-hidden="true">1</span>
             <span>
               <strong>신청서 작성</strong>
-              <span class="t">이름·연락처와 상세 주소를 적어 주세요. 출산 예정일은 선택입니다.</span>
+              <span class="t">이름·연락처·출산 예정일과 상세 주소를 적어 주세요.</span>
             </span>
           </li>
           <li>
@@ -1057,8 +1057,8 @@
               </select>
             </div>
             <div class="field">
-              <label for="f-due">출산 예정일</label>
-              <input id="f-due" name="due" type="date">
+              <label for="f-due">출산 예정일<span class="req">*</span></label>
+              <input id="f-due" name="due" type="date" required>
             </div>
           </div>
 
@@ -1293,6 +1293,11 @@
     if (digits(phoneEl.value).length < 9) {
       showError('연락처를 정확히 입력해 주세요. (예: 010-1234-5678)');
       phoneEl.focus();
+      return;
+    }
+    if (!dueEl.value) {
+      showError('출산 예정일을 선택해 주세요.');
+      dueEl.focus();
       return;
     }
     clearError();
