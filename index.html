@@ -1001,7 +1001,7 @@
             <span class="n" aria-hidden="true">1</span>
             <span>
               <strong>신청서 작성</strong>
-              <span class="t">이름·연락처·출산 예정일과 상세 주소를 적어 주세요.</span>
+              <span class="t">이름·연락처·출산 예정일(또는 출산일)과 상세 주소를 적어 주세요.</span>
             </span>
           </li>
           <li>
@@ -1057,7 +1057,7 @@
               </select>
             </div>
             <div class="field">
-              <label for="f-due">출산 예정일<span class="req">*</span></label>
+              <label for="f-due">출산 예정일 또는 출산일<span class="req">*</span></label>
               <input id="f-due" name="due" type="date" required>
             </div>
           </div>
@@ -1273,7 +1273,7 @@
       '이름: ' + (nameEl.value || '').trim(),
       '연락처: ' + (phoneEl.value || '').trim(),
       '주소: ' + ((addrEl.value || '').trim() || '미입력'),
-      '출산예정일: ' + (dueEl.value || '미입력')
+      '출산예정일/출산일: ' + (dueEl.value || '미입력')
     ];
     var region = regionEl.value || '';
     var memo = (memoEl.value || '').trim();
@@ -1296,7 +1296,7 @@
       return;
     }
     if (!dueEl.value) {
-      showError('출산 예정일을 선택해 주세요.');
+      showError('출산 예정일 또는 출산일을 선택해 주세요.');
       dueEl.focus();
       return;
     }
