@@ -555,6 +555,17 @@
   .apply-foot{text-align:center;font-size:12.5px;color:var(--muted);padding:26px 0 40px;}
   .apply-foot a{color:var(--muted);}
 
+  /* 신청서 상단 핵심 안내 */
+  .apply-hero{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%);padding:clamp(24px,4vw,40px) 0 clamp(4px,1vw,10px);}
+  .apply-hero .wrap{max-width:640px;}
+  .apply-hero h1{font-size:clamp(23px,3.8vw,31px);line-height:1.36;letter-spacing:-.03em;margin-top:10px;}
+  .apply-points{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:9px;}
+  .apply-points li{position:relative;padding-left:24px;font-size:14.5px;line-height:1.65;color:var(--ink);word-break:keep-all;}
+  .apply-points li::before{content:"";position:absolute;left:6px;top:8px;width:8px;height:8px;border-radius:50%;background:var(--coral);}
+  .apply-points strong{font-weight:800;}
+  .apply-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px;}
+  .apply-photos img{width:100%;height:110px;object-fit:cover;border-radius:14px;display:block;background:#eee;}
+
 </style>
 </head>
 <body class="apply-page" id="top">
@@ -566,19 +577,19 @@
 </header>
 
 <main id="main">
-  
-    도담도담산후도우미 강남서초지사
-    강남·서초·송파·강동·하남산후도우미, 문자로 상담하세요
-    안녕하세요, 도담도담산후도우미 강남서초지사입니다. 산후조리원 퇴소 후 산후도우미, 아직 고민 중이세요?
-    
-      · 보건복지부 사회서비스 품질인증 획득 (전국 1,342곳 중 9곳)
-      · 홈캠·백일상·유축기 대여 가능
-      · 정부지원 바우처 신청 가능 (출산 예정일 40일 전 ~ 출산 후 60일)
-      · 전원 한국인 관리사 · 지정·프리미엄 관리사 선택
-    
-    상담은 문자로 편하게 주세요. 이름·연락처·출산 예정일만 보내 주시면 확인 후 24시간 내 연락드립니다.
-    문자·전화 상담 010-4604-7727
-    서울 강남·서초·송파·강동·하남
+
+<section class="apply-hero">
+  <div class="wrap">
+    <span class="eyebrow">도담도담산후도우미</span>
+    <h1>강남·서초·송파·강동·하남<br>산후도우미, <span class="hl">문자로</span> 상담하세요</h1>
+    <ul class="apply-points">
+      <li>보건복지부 사회서비스 <strong>품질인증</strong> 획득 (전국 1,342곳 중 9곳)</li>
+      <li>홈캠·백일상·<strong>유축기 대여 가능</strong></li>
+      <li>정부지원 <strong>바우처</strong> 지원 — 출산 예정일 40일 전부터 출산 후 60일까지 신청</li>
+    </ul>
+  </div>
+</section>
+
 <section class="section section--cream" id="apply">
     <div class="wrap apply-grid">
       <div class="apply-copy">
